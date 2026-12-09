@@ -1,6 +1,5 @@
 # siRNA transfection in a 96-well plate. Our client Maria Weinert's 12-well protocol 
-# was scaled down by ten. As this involves 0.2uL of siRNA per well, this automated protocol
-# involves a siRNA working stock diluted by a factor of 10.
+# was scaled down by ten. 
 
 import math
 from opentrons import protocol_api
@@ -108,7 +107,7 @@ MIX_FAST_N, MIX_FAST_ULS = 2, 120.0
 MIX_SLOW_N, MIX_SLOW_ULS = 1, 60.0
 MIX_COMPLEX_FAST_ULS = 90.0
 
-TEMP_C = 10 #This is the temperature the siRNA is held at. It is a compromise 
+TEMP_C = 10 # This is the temperature the siRNA is held at. It is a compromise 
 # between the siRNA's ideal temperature of approximately 4C and the time 
 # required for the temperature module to bring it to this temperature.
 
