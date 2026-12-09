@@ -2,7 +2,7 @@
 
 ## The protocol being automated
 
-Lipid-based siRNA transfection of adherent cells in a 96-well plate. The client's 12-well protocol scaled down by ten, at her suggestion. At that scale the recipe needs 0.2 µL of siRNA and 0.2 µL of Lipofectamine per well, and no pipette on the robot can measure either. Working with the client, we start from a 10 µM working stock (diluted by tenfold from 100 µM) and prepare each condition in bulk rather than well by well: 2 µL drawn into 100 µL of Opti-MEM, with the Lipofectamine–Opti-MEM mix prepared once for the whole plate in 1.5 mL tubes. Each cell well ends up at roughly 16 nM siRNA. Those two choices shape most of what follows. The volumes below are the defaults: 12 siRNAs, 3 replicate wells each, all three controls, medium change off.
+Lipid-based siRNA transfection of adherent cells in a 96-well plate. The client's 12-well protocol scaled down by ten, at her suggestion. At that scale the recipe needs 0.2 µL of siRNA and 0.2 µL of Lipofectamine per well, and no pipette on the robot can measure either. Working with the client, we start from a 10 µM working stock (diluted by tenfold from 100 µM) and prepare each condition in bulk rather than well by well: 2 µL drawn into 100 µL of Opti-MEM, with the Lipofectamine-Opti-MEM mix prepared once for the whole plate in 1.5 mL tubes. Each cell well ends up at roughly 16 nM siRNA. Those two choices shape most of what follows. The volumes below are the defaults: 12 siRNAs, 3 replicate wells each, all three controls, medium change off.
 
 1. **Medium**
    - Cells arrive in 100 µL
@@ -34,13 +34,13 @@ Lipid-based siRNA transfection of adherent cells in a 96-well plate. The client'
 
 Controls, each switchable in the App: scrambled siRNA (sequence specificity), reagent-only (Lipofectamine toxicity), un-transfected (baseline, medium change only).
 
-**Not automated**: cell plating, the post-transfection medium change at ~16 h, and the 24–96 h incubation.
+**Not automated**: cell plating, the post-transfection medium change at ~16 h, and the 24-96 h incubation.
 
 ---
 
 ## Pseudo-code
 
-The code is in eight parts. Parts 1–7 decide and check everything, while part 8 is the part that moves the Opentron. The numbering here corresponds to numbering of the headings in the code.
+The code is in eight parts. Parts 1-7 decide and check everything, while part 8 is the part that moves the Opentron. The numbering here corresponds to numbering of the headings in the code.
 
 ### Part 1: Settings
 
