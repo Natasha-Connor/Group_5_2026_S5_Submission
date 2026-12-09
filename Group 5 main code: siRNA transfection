@@ -73,9 +73,9 @@ SAFE_Z = 140.0
 # Volumes (uL).
 # The lipid master mix and the medium are made with 15% excess, since some could be left behind.
 # TUBE_DEAD and RESERVOIR_DEAD account for this. The prep wells are not filled past 80% depth 
-# (PREP_FILL_FRACTION). The cells arrive in 100 uL (ARRIVAL_UL) and only 60 uL is exchanged (EXCHANGE_UL) 
-# so the cells do not die. As the opentron cannot tilt the plates and aspirating too close to
-# well floors created air bubbles in our tests, 60ul is the amount the OT-2 can reliably exchange.
+# (PREP_FILL_FRACTION). The cells arrive in 100 uL (ARRIVAL_UL) and the code's media exchange
+# exchanges 60 uL of cell medium (EXCHANGE_UL).  The opentron cannot tilt the plates and aspirating 
+# too close to well floors created air bubbles in our tests.
 BATCH_WELLS = 10
 OPTIMEM_PER_WELL = 10.0
 SIRNA_PER_WELL = 0.2
