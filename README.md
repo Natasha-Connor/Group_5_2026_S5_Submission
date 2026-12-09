@@ -58,11 +58,11 @@ P300 Gen2 on the left and the P20 Gen2 on the right.
 - Prep plate (slot 2) - Each condition that receives transfection Lipofectamine-siRNA is assigned one prep well. For up to 12 conditions, the code fills wells across row A (A1 - A12). For more than 12 conditions, it fills wells down each column (A1-H1 then A2-H2).
 - Destination plate (slot 1) - Each condition is assigned the number of replicate wells selected in the Opentrons App. For up to 12 conditions, each condition gets its own column, with replicates down the rows. For more than 12 conditions, conditions are grouped into eight rows.
 
-![Plate layout for nine siRNAs](9_siRNAs.JPG)
+<img width="853" height="629" alt="image" src="https://github.com/user-attachments/assets/a05a2dc5-adf8-4671-9b6d-531f50a2e314" />
 
 *Figure 4. 96 well destination plate layout for 9 siRNAs and 3 controls in triplicate. Columns 1-9 contain siRNAs 1-9. Columns 10-12 contain the scrambled siRNA (SC), Lipofectamine only (RO) and untransfected (UT) controls, respectively. Rows A-C contain the three replicates*
 
-![Plate layout for 20 siRNAs](20_siRNAs.JPG)
+<img width="848" height="616" alt="image" src="https://github.com/user-attachments/assets/f540bc81-49a0-459a-b8dc-00d142ee21ac" />
 
 *Figure 5. 96 well destination plate layout for 20 siRNAs and 3 controls in triplicate. Replicates are arranged side by side in 3 columns (1-3, 4-6 and 7-9), taking 69 wells. Control abbreviations are defined in Figure 3.*
 
@@ -100,7 +100,7 @@ All heights are measured from the well floor.
 
 Buffer and fluorescein were drawn from channels A7 and A1 respectively of the reservoir (slot 5). The source plate (slot 2) contained 204 uL of fluorescein per well in A1-F3. Columns 1-2 supplied the 5 and 6 mm runs, and column 3 supplied the 3 mm runs. At each dispense height, the OT‑2 transferred 20 uL of fluorescein into 4  wells containing 100 uL buffer (Slot 1), using a fresh tip per well or one tip for all transfers. The 4 blanks (E9-E12) each contained 120 uL of buffer. We used fluorescence to compare dye delivery and calculated the coefficient of variation (CV) to compare dispensing consistency across heights and between fresh and reused tips. 
 
-![Receiving plate layout for Code B](./CodeB_plate%20design.JPG)
+<img width="702" height="413" alt="image" src="https://github.com/user-attachments/assets/e1b27ee8-3514-483a-8cc1-af437ce88397" />
 
 *Figure 6. Receiving plate layout. Each group of 4 wells represents 4 dispenses at the indicated height, using either a fresh tip per well (f) or one tip across all four wells (r). B indicates blanks.*
 
