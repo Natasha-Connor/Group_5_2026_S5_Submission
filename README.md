@@ -49,7 +49,7 @@ P300 Gen2 on the left and the P20 Gen2 on the right.
 10. Empty
 11. Empty
 
-![OT-2 labware setup](./labware.png)
+<img width="374" height="293" alt="image" src="https://github.com/user-attachments/assets/f62f5a03-a157-4c2d-8a69-932e8b5779a9" />
 
 *Figure 3. OT-2 labware setup. The deck slot numbers correspond to the numbered list above.*
 
