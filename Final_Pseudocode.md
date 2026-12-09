@@ -118,7 +118,7 @@ Print what to load where, the plate map, and the tip count
 8 actions, written once here and used repeatedly in Part 8:
 
     travel                     rise to a safe height only when moving between labware
-    pick up and discard tip    via safe height? what height never over the deck? but when u do it like goes thru the slots wdym
+    pick up and discard tip    always rise to 140mm first, so the moving does not hit the temperature module
     draw                       aspirate slowly at the liquid surface, pause, then
                                touch the tip off on the wall
     dispense                   under the surface for accuracy, or inside the rim
