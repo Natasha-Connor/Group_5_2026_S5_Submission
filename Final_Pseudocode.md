@@ -2,7 +2,7 @@
 
 ## The protocol being automated
 
-Lipid-based siRNA transfection of adherent cells in a 96-well plate. The client's 12-well protocol scaled down by ten, at her suggestion. At that scale the recipe needs 0.2 µL of siRNA and 0.2 µL of Lipofectamine per well, and no pipette on the robot can measure either. Working with the client, we start from a 10 µM working stock (diluted by tenfold from 100 µM) and prepare each condition in bulk rather than well by well: 2 µL drawn into 100 µL of Opti-MEM, with the Lipofectamine-Opti-MEM mix prepared once for the whole plate in 1.5 mL tubes. Each cell well ends up at roughly 16 nM siRNA. Those two choices shape most of what follows. The volumes below are the defaults: 12 siRNAs, 3 replicate wells each, all three controls, medium change off.
+Lipid-based siRNA transfection of adherent cells in a 96-well plate. The client's 12-well protocol scaled down by ten, at her suggestion. At that scale the recipe needs 0.2 µL of siRNA and 0.2 µL of Lipofectamine per well, and no pipette on the robot can measure either. Working with the client, we start from a 10 µM working stock (diluted by tenfold from 100 µM) and prepare each condition in bulk rather than well by well: 2 µL drawn into 100 µL of Opti-MEM, with the Lipofectamine-Opti-MEM mix prepared once for the whole plate in 1.5 mL tubes. Each cell well ends up at roughly 16 nM siRNA. Those two choices shape most of what follows. The volumes below are the defaults: 12 siRNAs, 3 replicate wells each, all three controls, medium change on.
 
 1. **Medium**
    - Cells arrive in 100 µL
@@ -115,14 +115,16 @@ Print what to load where, the plate map, and the tip count
 ### Part 7: Decide how each action is done
 
 ```
-Five actions, written once here and used repeatedly in Part 8:
+8 actions, written once here and used repeatedly in Part 8:
 
-    travel         rise to a safe height only when moving between labware
-    draw           aspirate slowly at the liquid surface, pause, then
-                   touch the tip off on the wall
-    dispense       under the surface for accuracy, or inside the rim
-                   when the tip has to stay clean
-    mix            two fast strokes then one slow one; gentler for complexes
+    travel                     rise to a safe height only when moving between labware
+    pick up and discard tip    via safe height? what height never over the deck? but when u do it like goes thru the slots wdym
+    draw                       aspirate slowly at the liquid surface, pause, then
+                               touch the tip off on the wall
+    dispense                   under the surface for accuracy, or inside the rim
+                               when the tip has to stay clean
+    bulk                       move medium or Opti-MEM from reservoir, taking the first channel with enough left
+    mix                        two fast strokes then one slow one; gentler for complexes
     change medium  for each column: drain to waste, then refill
 
 // Part 8 reads as a protocol because all the technique sits here
