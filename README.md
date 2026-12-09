@@ -28,7 +28,8 @@ This interface allows the users to change:
 - Medium change or no change
 - Any combination of 3 controls: Scrambled siRNA, Lipofectamine only, untransfected
 
-![Opentrons App run-parameter form](./parameters.png)
+<img width="306" height="981" alt="image" src="https://github.com/user-attachments/assets/aefb0937-b987-4483-9ca3-6b3055271dd1" />
+
 
 _Figure 2. Parameter form for the siRNA transfection protocol in the Opentron. This example shows input for 5 siRNAs with 3 replicates_.
 
